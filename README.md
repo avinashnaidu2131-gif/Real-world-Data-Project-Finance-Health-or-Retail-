@@ -1,15 +1,19 @@
-# Predictive Modeling Using Machine Learning
+# Real-World Data Project (Finance)
 
 ## Objective
-Predict loan approval using classification algorithms.
+Analyze stock data and predict future prices.
 
-## Algorithms Used
-- Decision Tree
-- Random Forest
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
+- Scikit-learn
 
-## Evaluation
-- Accuracy Score
-- Confusion Matrix
+## Key Tasks
+- Data Cleaning
+- Trend Analysis
+- Correlation Analysis
+- Predictive Modeling
 
 ## Result
-Random Forest performed better with higher accuracy.
+Built a regression model to predict stock closing prices.
